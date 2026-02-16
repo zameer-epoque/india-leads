@@ -32,7 +32,7 @@ export default function HeroSection() {
 
                 <div className="flex justify-center gap-6">
                     <Link
-                        href="/buy-leads"
+                        href="/hyderabad-real-estate-leads"
                         className="px-8 py-4 bg-white text-gray-900 font-semibold rounded-full hover:scale-105 transition"
                     >
                         Buy Leads
