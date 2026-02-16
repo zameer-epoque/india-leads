@@ -48,7 +48,7 @@ export default function ContactPage() {
                 Phone Number
               </h3>
               <p className="text-gray-600 text-sm md:text-base">
-                +91 98765 43210
+                +91 8639971095
               </p>
             </div>
 
